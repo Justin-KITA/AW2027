@@ -65,14 +65,14 @@ section.benefits{padding-block:26px}
 .downloads a:hover{text-decoration:underline}
 .downloads small{font-weight:400}
 .who,.travel,footer{border-bottom:1px solid var(--line)}
-.grid.shows{gap:30px 32px;margin:28px 0}
-.shows article{display:grid;grid-template-columns:41% minmax(0,1fr);gap:16px;align-items:center}
+.grid.shows{gap:28px 30px;margin:28px 0}
+.shows article{display:grid;grid-template-columns:min(36%,calc(100% - 310px)) minmax(0,1fr);gap:14px;align-items:center}
+.shows article>div{align-self:start}
 .shows article>img{width:100%;height:auto;border-radius:4px}
-.shows h3{font-size:1.04rem;line-height:1.32;letter-spacing:-.015em;text-wrap:balance;margin-bottom:6px}
+.shows h3{font-size:.98rem;line-height:1.32;letter-spacing:-.025em;margin-bottom:6px}
 .shows article p{font-size:.91rem;line-height:1.5}
-.shows small{margin-top:7px;font-size:.82rem;color:#566079;line-height:1.4}
-@media(max-width:980px){.grid.shows{grid-template-columns:1fr;gap:22px}.shows article{grid-template-columns:min(36%,230px) minmax(0,1fr);gap:20px}}
-@media(max-width:540px){.shows article{grid-template-columns:34% minmax(0,1fr);gap:12px;align-items:start}.shows article>img{margin-top:4px}.shows h3{font-size:.98rem}.shows article p{font-size:.88rem}}
+@media(max-width:980px){.grid.shows{grid-template-columns:1fr;gap:22px}.shows article{grid-template-columns:min(36%,230px) minmax(0,1fr);gap:18px}}
+@media(max-width:550px){.shows article{grid-template-columns:35% minmax(0,1fr);gap:8px 12px}.shows article>div{display:contents}.shows h3{grid-column:1/-1;grid-row:1;margin:0;font-size:clamp(.86rem,4.3vw,.98rem)}.shows article p{font-size:.88rem}}
 .show-links{display:flex;gap:8px 24px;flex-wrap:wrap;margin-top:18px;font-size:.95rem}
 
 .grid p{font-size:.95rem}
@@ -195,10 +195,10 @@ input,select{font-size:16px}
 <section class="wrap sourcing"><h2>What you can source at AW 2027</h2>
 <p class="overintro">Explore four exhibition areas and the AI Factory Pavilion to find suppliers for your next project at COEX, March 3–5, 2027.</p>
 <div class="grid shows">
-<article><img loading="lazy" decoding="async" width="468" height="199" src="https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/aimex_web.png" alt="aimex"><div><h3>Industrial Automation &amp; Components</h3><p>Sensors, measuring instruments, control systems, drives, industrial PCs, and low-voltage switches</p><small>Hall A · Hall B Lobby</small></div></article>
-<article><img loading="lazy" decoding="async" width="469" height="199" src="https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/KoreaVisionShow_web.png" alt="Korea Vision Show"><div><h3>Machine Vision &amp; Inspection</h3><p>Smart cameras, vision sensors, image processing software, lenses, and lighting</p><small>Hall B</small></div></article>
-<article><img loading="lazy" decoding="async" width="469" height="199" src="https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/SmartFactoryExpo_web.png" alt="Smart Factory Expo and Smart Logistics Zone"><div><h3>Smart Manufacturing &amp; Logistics</h3><p>MES, industrial networks, collaborative robots, AGVs, AMRs, grippers, and conveyor systems</p><small>Halls C and D · Hall D Lobby</small></div></article>
-<article><img loading="lazy" decoding="async" width="469" height="199" src="https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/AI%20Factory%20Pavilion_web.png" alt="AI Factory Pavilion"><div><h3>Industrial AI &amp; Digital Transformation</h3><p>Industrial data platforms, AI for process optimization, physical AI, and production orchestration software</p><small>THE PLATZ · 2F</small></div></article>
+<article><img loading="lazy" decoding="async" width="468" height="199" src="https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/aimex_web.png" alt="aimex"><div><h3>Industrial Automation &amp; Components</h3><p>Sensors, measuring instruments, control systems, drives, industrial PCs, and low-voltage switches</p></div></article>
+<article><img loading="lazy" decoding="async" width="469" height="199" src="https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/KoreaVisionShow_web.png" alt="Korea Vision Show"><div><h3>Machine Vision &amp; Inspection</h3><p>Smart cameras, vision sensors, image processing software, lenses, and lighting</p></div></article>
+<article><img loading="lazy" decoding="async" width="469" height="199" src="https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/SmartFactoryExpo_web.png" alt="Smart Factory Expo and Smart Logistics Zone"><div><h3>Smart Manufacturing &amp; Logistics</h3><p>MES, industrial networks, collaborative robots, AGVs, AMRs, grippers, and conveyor systems</p></div></article>
+<article><img loading="lazy" decoding="async" width="469" height="199" src="https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/AI%20Factory%20Pavilion_web.png" alt="AI Factory Pavilion"><div><h3>Industrial AI &amp; Digital Transformation</h3><p>Industrial data platforms, AI for process optimization, physical AI, and production orchestration software</p></div></article>
 </div>
 <p class="show-links"><a href="https://www.automationworld.co.kr/overview-exhibition?hl=en" target="_blank" rel="noopener">Official exhibition overview ↗</a><a href="https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/AW%202027%20Brochure_EN.pdf" target="_blank" rel="noopener">AW 2027 brochure (PDF) ↗</a></p>
 <section class="catalog" id="products" aria-labelledby="catalog-title">
